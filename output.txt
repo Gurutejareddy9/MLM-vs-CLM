@@ -1,0 +1,7 @@
+Masked Language Modeling Output:
+Artificial intelligence is transforming the world. | Score: 0.72
+Artificial technology is transforming the world. | Score: 0.11
+Artificial intelligence has transforming the world. | Score: 0.05
+
+Causal Language Modeling Output:
+Artificial Intelligence is transforming the way we interact
